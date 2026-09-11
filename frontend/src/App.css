@@ -1,0 +1,40 @@
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.app-header {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.app-header h1 {
+  margin: 0 0 8px;
+  color: var(--primary);
+  font-size: 1.85rem;
+}
+
+.app-header p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.app-panel {
+  margin-top: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.app-panel h2 {
+  margin: 0 0 10px;
+  font-size: 1.3rem;
+}
+
+.muted {
+  color: var(--text-muted);
+}
