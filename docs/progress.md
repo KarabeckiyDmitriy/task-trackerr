@@ -1,15 +1,18 @@
 # Журнал этапов разработки — Task Tracker
 
 ## ЛР 1 — Старт проекта на React и TypeScript
+- Создан единый репозиторий с пакетом `frontend`, стартовый экран, строгая конфигурация TypeScript и воспроизводимая сборка.
+
+## ЛР 2 — Страницы приложения и навигация
 
 ### Результат
-- Выбрана тема 1 (**Task Tracker** — личный список задач со сроками и приоритетами).
-- Создан единый репозиторий с пакетом `frontend` (React + TypeScript + Vite).
-- Удалены стартовые шаблонные логотипы и счётчик, настроены `index.html` (`lang="ru"`), `App.tsx`, `App.css`, `index.css`.
-- Зафиксированы `.gitignore`, `.node-version`, `README.md` и `docs/progress.md`.
+- Установлен `react-router`, в `main.tsx` подключён единственный `BrowserRouter`.
+- Описаны типы `Task`, `TaskStatus`, `TaskPriority` (`src/types/task.ts`) и 6 демонстрационных записей (`src/data/tasks.ts`).
+- Созданы общий `AppLayout` с `NavLink` и `Outlet`, компонент `TaskCard` и страницы `TasksPage`, `TaskDetailsPage`, `NewTaskPage`, `NotFoundPage`.
 
 ### Шаги проверки
-1. `cd frontend && npm ci && npm run dev` — открывается экран Task Tracker без ошибок в консоли.
-2. Проверка `strict: true` — временное присвоение числа `appTitle` вызывает ошибку `npm run build`; после возврата строки сборка проходит.
-3. `npm run build && npm run preview` — production-сборка открывается корректно, горизонтальной прокрутки на 360px нет.
-4. Чистая копия репозитория устанавливается через `npm ci` и собирается через `npm run build`.
+1. Открытие `/` перенаправляет на `/tasks` и показывает 6 карточек задач.
+2. Открытие `/tasks/t1` и `/tasks/t2` показывает разные подробности; прямое открытие и F5 работают.
+3. Переход на `/tasks/new` открывает заглушку с общей шапкой; переходы в Network не перезагружают HTML-документ.
+4. Открытие `/unknown` показывает «Страница не найдена», а `/tasks/missing` — «Задача не найдена».
+5. Проверены узкий экран 360px, навигация Tab/Enter и сборка `npm run build && npm run preview`.

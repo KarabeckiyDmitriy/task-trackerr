@@ -1,0 +1,58 @@
+import type { Task } from '../types/task'
+
+export const tasks: Task[] = [
+  {
+    id: 't1',
+    title: 'Подготовить план семестрового проекта',
+    description: 'Описать сущности Task Tracker, маршруты SPA и структуру компонентов.',
+    status: 'done',
+    dueDate: '2026-09-18',
+    priority: 'high',
+    tag: 'Учёба',
+  },
+  {
+    id: 't2',
+    title: 'Сверстать адаптивный список задач',
+    description: 'Проверить отображение карточек и навигации на ширине 360px и на ноутбуке.',
+    status: 'in_progress',
+    dueDate: '2026-09-25',
+    priority: 'medium',
+    tag: 'Учёба',
+  },
+  {
+    id: 't3',
+    title: 'Обновить резюме и портфолио',
+    description: 'Добавить последние pet-проекты и ссылки на репозитории GitHub.',
+    status: 'todo',
+    dueDate: '2026-10-03',
+    priority: 'medium',
+    tag: 'Работа',
+  },
+  {
+    id: 't4',
+    title: 'Записаться на ежегодный медосмотр',
+    description: 'Уточнить расписание клиники и выбрать свободное утро на следующей неделе.',
+    status: 'todo',
+    dueDate: '2026-10-08',
+    priority: 'low',
+    tag: 'Здоровье',
+  },
+  {
+    id: 't5',
+    title: 'Разобрать домашний архив документов',
+    description: 'Разложить квитанции и договоры по папкам, отсканировать важные справки.',
+    status: 'in_progress',
+    dueDate: '2026-09-30',
+    priority: 'low',
+    tag: 'Дом',
+  },
+  {
+    id: 't6',
+    title: 'Подготовить презентацию к защите ЛР 2',
+    description: 'Проверить переходы SPA, прямое открытие карточки по URL и экран 404.',
+    status: 'todo',
+    dueDate: '2026-09-22',
+    priority: 'high',
+    tag: 'Учёба',
+  },
+]
